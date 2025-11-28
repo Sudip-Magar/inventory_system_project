@@ -9,7 +9,15 @@
 </head>
 
 <body>
-    {{ $slot }}
+      <!-- Sticky Navbar -->
+    @include('common.navbar')
+
+    <!-- Main content -->
+    <main class="pt-16">
+        <div class="max-w-7xl mx-auto p-4">
+            <div class="h-screen">{{ $slot }}</div>
+        </div>
+    </main>
 </body>
 
 </html>
